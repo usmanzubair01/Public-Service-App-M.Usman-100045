@@ -1,0 +1,142 @@
+[
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_icon_hero.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_icon_hero.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_ic_hotel.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\ic_hotel.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_ic_call.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\ic_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_circle_red_light.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_circle_red_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_splash.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_ic_phone.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\ic_phone.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\layout_activity_hospitals.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\layout\\activity_hospitals.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\layout_activity_hotels.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\layout\\activity_hotels.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_circle_orange_light.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_circle_orange_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_ic_city.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\ic_city.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_college_logo.jpg.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\college_logo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_ic_fire.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\ic_fire.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_ic_hospital.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\ic_hospital.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_icon_header.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_icon_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_header_purple.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_header_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_logo.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_badge_blue.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_badge_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\layout_item_contact.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\layout\\item_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_badge_red.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_badge_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_circle_blue_light.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_circle_blue_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_ic_police.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\ic_police.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\mipmap_ic_launcher.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\mipmap\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_badge_orange.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_badge_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_call_button.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_call_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_ic_emergency.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\ic_emergency.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_index_circle.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_index_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_hero.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_hero.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_circle_purple_light.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_circle_purple_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-debug-32:\\drawable_bg_header_red.xml.flat",
+        "source": "C:\\Users\\razas\\.gradle\\daemon\\9.0-milestone-1\\com.publicservice.app-main-34:\\drawable\\bg_header_red.xml"
+    },
+    {
+        "merged": "com.publicservice.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.publicservice.app-main-34:/layout/activity_main.xml"
+    }
+]

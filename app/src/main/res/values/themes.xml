@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base app theme -->
+    <style name="Theme.PublicServiceApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue_mid</item>
+        <item name="colorPrimaryDark">@color/blue_dark</item>
+        <item name="colorAccent">@color/blue_sky</item>
+        <item name="android:windowBackground">@color/grey_light</item>
+        <item name="android:statusBarColor">@color/blue_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+    </style>
+
+    <!-- Splash — completely transparent / gradient window background -->
+    <style name="Theme.PublicServiceApp.Splash" parent="Theme.PublicServiceApp">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:statusBarColor">@color/blue_dark</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+</resources>

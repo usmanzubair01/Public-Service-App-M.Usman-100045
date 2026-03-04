@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="blue_dark">#0D47A1</color>
+    <color name="blue_light">#E3F2FD</color>
+    <color name="blue_mid">#1565C0</color>
+    <color name="blue_sky">#0288D1</color>
+    <color name="grey_dark">#37474F</color>
+    <color name="grey_light">#F5F7FA</color>
+    <color name="grey_mid">#607D8B</color>
+    <color name="logo_green">#008337</color>
+    <color name="logo_red">#D32F2F</color>
+    <color name="orange">#FF6F00</color>
+    <color name="orange_light">#FFF3E0</color>
+    <color name="purple">#6A1B9A</color>
+    <color name="purple_light">#F3E5F5</color>
+    <color name="red">#E53935</color>
+    <color name="red_dark">#D32F2F</color>
+    <color name="red_light">#FFEBEE</color>
+    <color name="status_bar">#0D47A1</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Public Service App</string>
+    <style name="Theme.PublicServiceApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue_mid</item>
+        <item name="colorPrimaryDark">@color/blue_dark</item>
+        <item name="colorAccent">@color/blue_sky</item>
+        <item name="android:windowBackground">@color/grey_light</item>
+        <item name="android:statusBarColor">@color/blue_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+    </style>
+    <style name="Theme.PublicServiceApp.Splash" parent="Theme.PublicServiceApp">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:statusBarColor">@color/blue_dark</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
